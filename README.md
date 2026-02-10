@@ -1,6 +1,6 @@
 # Covidex
 
-A comprehensive Python package for analyzing, visualizing, and processing Covid-19 datasets using NumPy and Pandas.
+A comprehensive EXAMPLE Python package for analyzing, visualizing, and processing Covid-19 datasets using NumPy and Pandas.
 
 ## Installation
 
